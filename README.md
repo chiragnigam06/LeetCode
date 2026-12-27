@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/chiragnigam06/LeetCode/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/chiragnigam06/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/chiragnigam06/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [3527-find-the-most-common-response](https://github.com/chiragnigam06/LeetCode/tree/master/3527-find-the-most-common-response) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/chiragnigam06/LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3842-toggle-light-bulbs](https://github.com/chiragnigam06/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/chiragnigam06/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/chiragnigam06/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/chiragnigam06/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/chiragnigam06/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3527-find-the-most-common-response](https://github.com/chiragnigam06/LeetCode/tree/master/3527-find-the-most-common-response) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/chiragnigam06/LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3842-toggle-light-bulbs](https://github.com/chiragnigam06/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/chiragnigam06/LeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/chiragnigam06/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/chiragnigam06/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3527-find-the-most-common-response](https://github.com/chiragnigam06/LeetCode/tree/master/3527-find-the-most-common-response) |
 | [3894-traffic-signal-color](https://github.com/chiragnigam06/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
@@ -281,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/chiragnigam06/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3527-find-the-most-common-response](https://github.com/chiragnigam06/LeetCode/tree/master/3527-find-the-most-common-response) |
 ## Game Theory
 |  |
 | ------- |
