@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/chiragnigam06/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/chiragnigam06/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3527-find-the-most-common-response](https://github.com/chiragnigam06/LeetCode/tree/master/3527-find-the-most-common-response) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chiragnigam06/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/chiragnigam06/LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3842-toggle-light-bulbs](https://github.com/chiragnigam06/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/chiragnigam06/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/chiragnigam06/LeetCode/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/chiragnigam06/LeetCode/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/chiragnigam06/LeetCode/tree/master/1406-stone-game-iii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chiragnigam06/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Trie
 |  |
 | ------- |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3310-remove-methods-from-project](https://github.com/chiragnigam06/LeetCode/tree/master/3310-remove-methods-from-project) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chiragnigam06/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/chiragnigam06/LeetCode/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Stack
 |  |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/chiragnigam06/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/chiragnigam06/LeetCode/tree/master/0137-single-number-ii) |
 | [0371-sum-of-two-integers](https://github.com/chiragnigam06/LeetCode/tree/master/0371-sum-of-two-integers) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chiragnigam06/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Matrix
 |  |
 | ------- |
@@ -334,4 +338,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/chiragnigam06/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [1145-binary-tree-coloring-game](https://github.com/chiragnigam06/LeetCode/tree/master/1145-binary-tree-coloring-game) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chiragnigam06/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chiragnigam06/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
