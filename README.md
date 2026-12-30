@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/chiragnigam06/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/chiragnigam06/LeetCode/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/chiragnigam06/LeetCode/tree/master/0048-rotate-image) |
+| [0056-merge-intervals](https://github.com/chiragnigam06/LeetCode/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/chiragnigam06/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/chiragnigam06/LeetCode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/chiragnigam06/LeetCode/tree/master/0074-search-a-2d-matrix) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/chiragnigam06/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/chiragnigam06/LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/chiragnigam06/LeetCode/tree/master/0018-4sum) |
+| [0056-merge-intervals](https://github.com/chiragnigam06/LeetCode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/chiragnigam06/LeetCode/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/chiragnigam06/LeetCode/tree/master/0148-sort-list) |
 | [0628-maximum-product-of-three-numbers](https://github.com/chiragnigam06/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -350,4 +352,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chiragnigam06/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/chiragnigam06/LeetCode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
