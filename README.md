@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/chiragnigam06/LeetCode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/chiragnigam06/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/chiragnigam06/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0094-binary-tree-inorder-traversal](https://github.com/chiragnigam06/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/chiragnigam06/LeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Backtracking
 |  |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/chiragnigam06/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/chiragnigam06/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [1145-binary-tree-coloring-game](https://github.com/chiragnigam06/LeetCode/tree/master/1145-binary-tree-coloring-game) |
 | [3310-remove-methods-from-project](https://github.com/chiragnigam06/LeetCode/tree/master/3310-remove-methods-from-project) |
@@ -346,11 +348,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/chiragnigam06/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/chiragnigam06/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [1145-binary-tree-coloring-game](https://github.com/chiragnigam06/LeetCode/tree/master/1145-binary-tree-coloring-game) |
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/chiragnigam06/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0110-balanced-binary-tree](https://github.com/chiragnigam06/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [1145-binary-tree-coloring-game](https://github.com/chiragnigam06/LeetCode/tree/master/1145-binary-tree-coloring-game) |
 ## Topological Sort
