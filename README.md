@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/chiragnigam06/LeetCode/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/chiragnigam06/LeetCode/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/chiragnigam06/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chiragnigam06/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/chiragnigam06/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3527-find-the-most-common-response](https://github.com/chiragnigam06/LeetCode/tree/master/3527-find-the-most-common-response) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/chiragnigam06/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/chiragnigam06/LeetCode/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/chiragnigam06/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0166-fraction-to-recurring-decimal](https://github.com/chiragnigam06/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chiragnigam06/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/chiragnigam06/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/chiragnigam06/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/chiragnigam06/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/chiragnigam06/LeetCode/tree/master/0125-valid-palindrome) |
 | [0166-fraction-to-recurring-decimal](https://github.com/chiragnigam06/LeetCode/tree/master/0166-fraction-to-recurring-decimal) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/chiragnigam06/LeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chiragnigam06/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/chiragnigam06/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/chiragnigam06/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3527-find-the-most-common-response](https://github.com/chiragnigam06/LeetCode/tree/master/3527-find-the-most-common-response) |
@@ -287,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/chiragnigam06/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/chiragnigam06/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3527-find-the-most-common-response](https://github.com/chiragnigam06/LeetCode/tree/master/3527-find-the-most-common-response) |
 ## Game Theory
