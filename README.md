@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/chiragnigam06/LeetCode/tree/master/0120-triangle) |
 | [0136-single-number](https://github.com/chiragnigam06/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/chiragnigam06/LeetCode/tree/master/0137-single-number-ii) |
+| [0238-product-of-array-except-self](https://github.com/chiragnigam06/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/chiragnigam06/LeetCode/tree/master/0283-move-zeroes) |
 | [0486-predict-the-winner](https://github.com/chiragnigam06/LeetCode/tree/master/0486-predict-the-winner) |
 | [0605-can-place-flowers](https://github.com/chiragnigam06/LeetCode/tree/master/0605-can-place-flowers) |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/chiragnigam06/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [1140-stone-game-ii](https://github.com/chiragnigam06/LeetCode/tree/master/1140-stone-game-ii) |
 ## Tree
 |  |
