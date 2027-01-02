@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/chiragnigam06/LeetCode/tree/master/0120-triangle) |
 | [0136-single-number](https://github.com/chiragnigam06/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/chiragnigam06/LeetCode/tree/master/0137-single-number-ii) |
+| [0283-move-zeroes](https://github.com/chiragnigam06/LeetCode/tree/master/0283-move-zeroes) |
 | [0486-predict-the-winner](https://github.com/chiragnigam06/LeetCode/tree/master/0486-predict-the-winner) |
 | [0605-can-place-flowers](https://github.com/chiragnigam06/LeetCode/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/chiragnigam06/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/chiragnigam06/LeetCode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/chiragnigam06/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/chiragnigam06/LeetCode/tree/master/0148-sort-list) |
+| [0283-move-zeroes](https://github.com/chiragnigam06/LeetCode/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/chiragnigam06/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [1768-merge-strings-alternately](https://github.com/chiragnigam06/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/chiragnigam06/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
